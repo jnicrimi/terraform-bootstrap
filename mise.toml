@@ -9,7 +9,7 @@ lefthook = "2.3.3"
 tombi = "1.12.1"
 terraform = "1.17.3"
 tflint = "0.66.0"
-aws-cli = "2.44.5"
+aws-cli = "2.44.6"
 
 [tasks.setup]
 description = "環境基盤を最新化"
